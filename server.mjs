@@ -1,3 +1,6 @@
+console.error('Simulated startup failure for Embr deployment-log test');
+process.exit(1);
+
 import { createServer } from 'node:http';
 
 createServer((request, response) => {
