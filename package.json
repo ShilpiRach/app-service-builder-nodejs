@@ -5,6 +5,7 @@
   "type": "module",
   "engines": { "node": "24.x" },
   "scripts": {
+    "build": "echo Simulated build failure for Embr deployment-log test && exit 1",
     "start": "node server.mjs",
     "test": "node --test server.test.mjs"
   }
