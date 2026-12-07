@@ -1,0 +1,8 @@
+components:
+- name: app
+  role: web
+  platform: nodejs
+  platformVersion: 24
+  run:
+    port: 8080
+  path: /
